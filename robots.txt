@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rickdigitalestudio.github.io/ad-ministerio-santos-3d/sitemap.xml
